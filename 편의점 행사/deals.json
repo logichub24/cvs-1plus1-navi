@@ -4898,22 +4898,6 @@
     }
   },
   {
-    "id": "풀무원액티비아사과",
-    "name": "풀무원)액티비아사과150g",
-    "category": "유제품",
-    "price": 3200,
-    "saving": 3200,
-    "barcode": "8809274516413",
-    "events": {
-      "CU": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809274516413_1.png"
-      }
-    }
-  },
-  {
     "id": "풀무원액티비아딸기",
     "name": "풀무원)액티비아딸기150g",
     "category": "유제품",
@@ -10201,7 +10185,7 @@
         "type": "1+1",
         "isNew": false,
         "daysLeft": null,
-        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800378230700.jpg"
+        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800378230700.png"
       }
     }
   },
@@ -10217,7 +10201,7 @@
         "type": "1+1",
         "isNew": false,
         "daysLeft": null,
-        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800378230717.jpg"
+        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800378230717.png"
       }
     }
   },
@@ -10233,7 +10217,7 @@
         "type": "1+1",
         "isNew": false,
         "daysLeft": null,
-        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800378230724.jpg"
+        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800378230724.png"
       }
     }
   },
@@ -16951,7 +16935,7 @@
         "type": "2+1",
         "isNew": false,
         "daysLeft": null,
-        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801007289649.jpg"
+        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801007289649.png"
       }
     }
   },
@@ -17831,7 +17815,7 @@
         "type": "2+1",
         "isNew": false,
         "daysLeft": null,
-        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801492377654.png"
+        "image": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801492377654_1.png"
       }
     }
   },
@@ -83672,6 +83656,22 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8901138011413.JPG"
+      }
+    }
+  },
+  {
+    "id": "mds해장파스타",
+    "name": "MDS)해장파스타230g",
+    "category": "간편식",
+    "price": 4200,
+    "saving": 1400,
+    "barcode": "8805684014235",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8805684014235.JPG"
       }
     }
   },
