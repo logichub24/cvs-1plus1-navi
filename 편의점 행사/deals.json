@@ -75484,6 +75484,70 @@
     }
   },
   {
+    "id": "하이네켄넌알콜",
+    "name": "하이네켄)넌알콜330ml",
+    "category": "주류",
+    "price": 3500,
+    "saving": 3500,
+    "barcode": "8712000055721",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8712000056896.JPG"
+      }
+    }
+  },
+  {
+    "id": "롯데클라우드논알콜릭캔",
+    "name": "롯데)클라우드논알콜릭캔500ml",
+    "category": "주류",
+    "price": 2800,
+    "saving": 2800,
+    "barcode": "8801022025048",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801022025086.JPG"
+      }
+    }
+  },
+  {
+    "id": "오비뉴카스레몬제로캔",
+    "name": "오비)뉴카스레몬제로캔495ml",
+    "category": "주류",
+    "price": 2800,
+    "saving": 2800,
+    "barcode": "8801858048952",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801858048952.JPG"
+      }
+    }
+  },
+  {
+    "id": "오븐매콤다리살꼬치판매용",
+    "name": "오븐)매콤다리살꼬치(판매용)",
+    "category": "간편식",
+    "price": 2400,
+    "saving": 2400,
+    "barcode": "1500000165703",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/1500000165703.JPG"
+      }
+    }
+  },
+  {
     "id": "cj행복한콩찌개두부",
     "name": "CJ) 행복한콩찌개두부380G",
     "category": "기타",
@@ -75544,6 +75608,38 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007711140.JPG"
+      }
+    }
+  },
+  {
+    "id": "남양악마의유혹카페라떼",
+    "name": "남양)악마의유혹카페라떼250ml",
+    "category": "음료",
+    "price": 2700,
+    "saving": 2700,
+    "barcode": "8801069420417",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801069420417.JPG"
+      }
+    }
+  },
+  {
+    "id": "남양악마의유혹바닐라라떼",
+    "name": "남양)악마의유혹바닐라라떼250ml",
+    "category": "음료",
+    "price": 2700,
+    "saving": 2700,
+    "barcode": "8801069421377",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801069421377.JPG"
       }
     }
   },
@@ -75784,54 +75880,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8805915821014.JPG"
-      }
-    }
-  },
-  {
-    "id": "하이네켄넌알콜",
-    "name": "하이네켄)넌알콜330ml",
-    "category": "주류",
-    "price": 3500,
-    "saving": 3500,
-    "barcode": "8712000055721",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8712000056896.JPG"
-      }
-    }
-  },
-  {
-    "id": "롯데클라우드논알콜릭캔",
-    "name": "롯데)클라우드논알콜릭캔500ml",
-    "category": "주류",
-    "price": 2800,
-    "saving": 2800,
-    "barcode": "8801022025048",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801022025086.JPG"
-      }
-    }
-  },
-  {
-    "id": "오비뉴카스레몬제로캔",
-    "name": "오비)뉴카스레몬제로캔495ml",
-    "category": "주류",
-    "price": 2800,
-    "saving": 2800,
-    "barcode": "8801858048952",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801858048952.JPG"
       }
     }
   },
@@ -83372,6 +83420,38 @@
     }
   },
   {
+    "id": "오비카스제로캔",
+    "name": "오비)카스제로캔500ml",
+    "category": "주류",
+    "price": 2800,
+    "saving": 933,
+    "barcode": "8801858046149",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801858046149.JPG"
+      }
+    }
+  },
+  {
+    "id": "오비카스레몬스퀴즈제로캔",
+    "name": "오비)카스레몬스퀴즈제로캔473ml",
+    "category": "주류",
+    "price": 2800,
+    "saving": 933,
+    "barcode": "8801858048259",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801858048259.JPG"
+      }
+    }
+  },
+  {
     "id": "신선냉동대패삼겹살",
     "name": "신선)냉동대패삼겹살300g",
     "category": "기타",
@@ -83381,7 +83461,7 @@
     "events": {
       "EMART24": {
         "type": "2+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/1500000207557.JPG"
       }
@@ -83628,6 +83708,54 @@
     }
   },
   {
+    "id": "성수310바나나우유",
+    "name": "성수310)바나나우유300ml",
+    "category": "음료",
+    "price": 1800,
+    "saving": 600,
+    "barcode": "8809117022576",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809117022576.JPG"
+      }
+    }
+  },
+  {
+    "id": "성수310딸기우유",
+    "name": "성수310)딸기우유300ml",
+    "category": "음료",
+    "price": 1800,
+    "saving": 600,
+    "barcode": "8809117022583",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809117022583.JPG"
+      }
+    }
+  },
+  {
+    "id": "성수310커피우유",
+    "name": "성수310)커피우유300ml",
+    "category": "음료",
+    "price": 1800,
+    "saving": 600,
+    "barcode": "8809117022606",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809117022606.JPG"
+      }
+    }
+  },
+  {
     "id": "마이노멀저당과일푸딩복숭아",
     "name": "마이노멀)저당과일푸딩복숭아185g",
     "category": "기타",
@@ -83701,7 +83829,7 @@
     "events": {
       "EMART24": {
         "type": "2+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809872533317.JPG"
       }
@@ -83717,7 +83845,7 @@
     "events": {
       "EMART24": {
         "type": "2+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809872533331.JPG"
       }
@@ -85128,38 +85256,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801382150770.JPG"
-      }
-    }
-  },
-  {
-    "id": "오비카스제로캔",
-    "name": "오비)카스제로캔500ml",
-    "category": "주류",
-    "price": 2800,
-    "saving": 933,
-    "barcode": "8801858046149",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801858046149.JPG"
-      }
-    }
-  },
-  {
-    "id": "오비카스레몬스퀴즈제로캔",
-    "name": "오비)카스레몬스퀴즈제로캔473ml",
-    "category": "주류",
-    "price": 2800,
-    "saving": 933,
-    "barcode": "8801858048259",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801858048259.JPG"
       }
     }
   },
