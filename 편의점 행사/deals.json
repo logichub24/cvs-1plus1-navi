@@ -45562,7 +45562,7 @@
         "image": "https://image.woodongs.com/imgsvr/item/GD_8801155744502_003.jpg"
       },
       "EMART24": {
-        "type": "1+1",
+        "type": "2+1",
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801155744502.JPG"
@@ -75548,6 +75548,38 @@
     }
   },
   {
+    "id": "피죤스프레이핑크로즈",
+    "name": "피죤)스프레이핑크로즈430ml",
+    "category": "생활용품",
+    "price": 11900,
+    "saving": 11900,
+    "barcode": "8801101890925",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801101890956.JPG"
+      }
+    }
+  },
+  {
+    "id": "피죤스프레이옐로미모사",
+    "name": "피죤)스프레이옐로미모사430ml",
+    "category": "생활용품",
+    "price": 11900,
+    "saving": 11900,
+    "barcode": "8801101890932",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801101890963.JPG"
+      }
+    }
+  },
+  {
     "id": "풀무원국산콩부침두부",
     "name": "풀무원)국산콩부침두부210g",
     "category": "기타",
@@ -75740,38 +75772,6 @@
     }
   },
   {
-    "id": "신선1등급란6입l대란",
-    "name": "신선)1등급란6입(L/대란)",
-    "category": "기타",
-    "price": 3580,
-    "saving": 3580,
-    "barcode": "8803465020178",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8803465020178.JPG"
-      }
-    }
-  },
-  {
-    "id": "에스엠전통호두과자",
-    "name": "에스엠)전통호두과자108g",
-    "category": "스낵·과자",
-    "price": 2800,
-    "saving": 2800,
-    "barcode": "8804508201332",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8804508201332.JPG"
-      }
-    }
-  },
-  {
     "id": "종근당건강아임비타메가팩",
     "name": "종근당건강)아임비타메가팩",
     "category": "기타",
@@ -75848,22 +75848,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/305210206779.JPG"
-      }
-    }
-  },
-  {
-    "id": "트롤리레드후르츠미니링스",
-    "name": "트롤리)레드후르츠미니링스100g",
-    "category": "기타",
-    "price": 2500,
-    "saving": 2500,
-    "barcode": "4003084319637",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/4003084319637.JPG"
       }
     }
   },
@@ -75980,54 +75964,6 @@
     }
   },
   {
-    "id": "호올스제로슈가민트수박향15",
-    "name": "호올스)제로슈가민트수박향15.4g",
-    "category": "기타",
-    "price": 2000,
-    "saving": 2000,
-    "barcode": "7622202342103",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/7622202342103.JPG"
-      }
-    }
-  },
-  {
-    "id": "호올스제로슈가민트민트향15",
-    "name": "호올스)제로슈가민트민트향15.4g",
-    "category": "기타",
-    "price": 2000,
-    "saving": 2000,
-    "barcode": "7622202342134",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/7622202342134.JPG"
-      }
-    }
-  },
-  {
-    "id": "페레로로쉐오리진t2",
-    "name": "페레로)로쉐오리진T2",
-    "category": "기타",
-    "price": 3500,
-    "saving": 3500,
-    "barcode": "8000500452424",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8000500452424.JPG"
-      }
-    }
-  },
-  {
     "id": "후버사과주스s",
     "name": "후버)사과주스200ml(S)",
     "category": "음료",
@@ -76088,22 +76024,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8410707007509.JPG"
-      }
-    }
-  },
-  {
-    "id": "트롤리핑구미",
-    "name": "트롤리)핑구미100g",
-    "category": "기타",
-    "price": 2500,
-    "saving": 2500,
-    "barcode": "8436036189105",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8436036189105.JPG"
       }
     }
   },
@@ -76824,22 +76744,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045750750.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기추라면",
-    "name": "오뚜기)추라면",
-    "category": "라면",
-    "price": 2000,
-    "saving": 2000,
-    "barcode": "8801045858241",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045858241.JPG"
       }
     }
   },
@@ -78204,134 +78108,6 @@
     }
   },
   {
-    "id": "삼양탱글갈릭오일파스타큰컵",
-    "name": "삼양)탱글갈릭오일파스타큰컵",
-    "category": "간편식",
-    "price": 2500,
-    "saving": 2500,
-    "barcode": "8801073216570",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073216570.JPG"
-      }
-    }
-  },
-  {
-    "id": "삼양탱글바질토마토프로틴파스타큰컵",
-    "name": "삼양)탱글바질토마토프로틴파스타큰컵",
-    "category": "간편식",
-    "price": 2500,
-    "saving": 2500,
-    "barcode": "8801073217201",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073217201.JPG"
-      }
-    }
-  },
-  {
-    "id": "삼양탱글갈릭쉬림프프로틴파스타큰컵",
-    "name": "삼양)탱글갈릭쉬림프프로틴파스타큰컵",
-    "category": "간편식",
-    "price": 2500,
-    "saving": 2500,
-    "barcode": "8801073217294",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073217294.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심켈로그첵스초코컵시리얼",
-    "name": "농심)켈로그첵스초코컵시리얼",
-    "category": "기타",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8801083323305",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083323305.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심켈로그후르트링컵시리얼",
-    "name": "농심)켈로그후르트링컵시리얼",
-    "category": "기타",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8801083333007",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083333007.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심켈로그콘푸로스트컵시리얼",
-    "name": "농심)켈로그콘푸로스트컵시리얼",
-    "category": "기타",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8801083333304",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083333304.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심켈로그첵스초코쿠키앤크림컵시리얼",
-    "name": "농심)켈로그첵스초코쿠키앤크림컵시리얼",
-    "category": "스낵·과자",
-    "price": 2500,
-    "saving": 2500,
-    "barcode": "8801083422824",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083422824.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심켈로그프로틴그래놀라제로슈거컵시리얼",
-    "name": "농심)켈로그프로틴그래놀라제로슈거컵시리얼",
-    "category": "스낵·과자",
-    "price": 2500,
-    "saving": 2500,
-    "barcode": "8801083422831",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083422831.JPG"
-      }
-    }
-  },
-  {
     "id": "코카일로하스피치펫",
     "name": "코카)일로하스피치펫540ml",
     "category": "기타",
@@ -78680,38 +78456,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801101889363.JPG"
-      }
-    }
-  },
-  {
-    "id": "피죤스프레이핑크로즈",
-    "name": "피죤)스프레이핑크로즈120ml",
-    "category": "생활용품",
-    "price": 6900,
-    "saving": 6900,
-    "barcode": "8801101890956",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801101890956.JPG"
-      }
-    }
-  },
-  {
-    "id": "피죤스프레이옐로미모사",
-    "name": "피죤)스프레이옐로미모사120ml",
-    "category": "생활용품",
-    "price": 6900,
-    "saving": 6900,
-    "barcode": "8801101890963",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801101890963.JPG"
       }
     }
   },
@@ -83436,38 +83180,6 @@
     }
   },
   {
-    "id": "삼진미니어묵꼬치",
-    "name": "삼진)미니어묵꼬치290g",
-    "category": "간편식",
-    "price": 9900,
-    "saving": 9900,
-    "barcode": "8809872451635",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809872451635.JPG"
-      }
-    }
-  },
-  {
-    "id": "삼진미니땡초봉꼬치",
-    "name": "삼진)미니땡초봉꼬치320g",
-    "category": "간편식",
-    "price": 9900,
-    "saving": 9900,
-    "barcode": "8809872452014",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809872452014.JPG"
-      }
-    }
-  },
-  {
     "id": "세아달식이한우육포",
     "name": "세아)달식이한우육포35g",
     "category": "기타",
@@ -83656,6 +83368,22 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8901138011413.JPG"
+      }
+    }
+  },
+  {
+    "id": "신선냉동대패삼겹살",
+    "name": "신선)냉동대패삼겹살300g",
+    "category": "기타",
+    "price": 7980,
+    "saving": 2660,
+    "barcode": "1500000207557",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/1500000207557.JPG"
       }
     }
   },
@@ -83960,6 +83688,38 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809720822099.JPG"
+      }
+    }
+  },
+  {
+    "id": "익스트림딜리쉬프로틴쿠키레드벨벳초코",
+    "name": "익스트림)딜리쉬프로틴쿠키레드벨벳초코",
+    "category": "스낵·과자",
+    "price": 2400,
+    "saving": 800,
+    "barcode": "8809872533317",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809872533317.JPG"
+      }
+    }
+  },
+  {
+    "id": "익스트림딜리쉬프로틴쿠키단짠황치즈",
+    "name": "익스트림)딜리쉬프로틴쿠키단짠황치즈",
+    "category": "스낵·과자",
+    "price": 2400,
+    "saving": 800,
+    "barcode": "8809872533331",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809872533331.JPG"
       }
     }
   },
@@ -86092,6 +85852,38 @@
     }
   },
   {
+    "id": "호올스제로슈가민트수박향15",
+    "name": "호올스)제로슈가민트수박향15.4g",
+    "category": "기타",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "7622202342103",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/7622202342103.JPG"
+      }
+    }
+  },
+  {
+    "id": "호올스제로슈가민트민트향15",
+    "name": "호올스)제로슈가민트민트향15.4g",
+    "category": "기타",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "7622202342134",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/7622202342134.JPG"
+      }
+    }
+  },
+  {
     "id": "호올스스트로베리27",
     "name": "호올스)스트로베리27.9g",
     "category": "기타",
@@ -87948,6 +87740,22 @@
     }
   },
   {
+    "id": "오뚜기추라면",
+    "name": "오뚜기)추라면",
+    "category": "라면",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "8801045858241",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045858241.JPG"
+      }
+    }
+  },
+  {
     "id": "오뚜기컵밥참기름김치볶음밥",
     "name": "오뚜기)컵밥참기름김치볶음밥259g",
     "category": "간편식",
@@ -88936,6 +88744,54 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073145382.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양탱글갈릭오일파스타큰컵",
+    "name": "삼양)탱글갈릭오일파스타큰컵",
+    "category": "간편식",
+    "price": 2500,
+    "saving": 833,
+    "barcode": "8801073216570",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073216570.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양탱글바질토마토프로틴파스타큰컵",
+    "name": "삼양)탱글바질토마토프로틴파스타큰컵",
+    "category": "간편식",
+    "price": 2500,
+    "saving": 833,
+    "barcode": "8801073217201",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073217201.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양탱글갈릭쉬림프프로틴파스타큰컵",
+    "name": "삼양)탱글갈릭쉬림프프로틴파스타큰컵",
+    "category": "간편식",
+    "price": 2500,
+    "saving": 833,
+    "barcode": "8801073217294",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073217294.JPG"
       }
     }
   },
@@ -92568,38 +92424,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/9421013448534.JPG"
-      }
-    }
-  },
-  {
-    "id": "캐드베리데어리밀크",
-    "name": "캐드베리)데어리밀크34g",
-    "category": "기타",
-    "price": 2200,
-    "saving": 733,
-    "barcode": "9556182104001",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/9556182104001.JPG"
-      }
-    }
-  },
-  {
-    "id": "캐드베리데어리밀크헤이즐넛",
-    "name": "캐드베리)데어리밀크헤이즐넛32g",
-    "category": "기타",
-    "price": 2200,
-    "saving": 733,
-    "barcode": "9556182104025",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/9556182104025.JPG"
       }
     }
   }
