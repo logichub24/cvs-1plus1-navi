@@ -13518,7 +13518,7 @@
         "image": "https://www.7-eleven.co.kr/upload/product/8801007/526515.1.jpg"
       },
       "EMART24": {
-        "type": "1+1",
+        "type": "2+1",
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007526515.JPG"
@@ -75484,6 +75484,534 @@
     }
   },
   {
+    "id": "cj스팸싱글클래식",
+    "name": "CJ)스팸싱글클래식80g",
+    "category": "기타",
+    "price": 3900,
+    "saving": 3900,
+    "barcode": "8801007117515",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007117515.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj비비고참기름김12봉",
+    "name": "CJ)비비고참기름김12봉",
+    "category": "기타",
+    "price": 10800,
+    "saving": 10800,
+    "barcode": "8801007625058",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007625058.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj비비고들기름김12봉",
+    "name": "CJ)비비고들기름김12봉",
+    "category": "기타",
+    "price": 10800,
+    "saving": 10800,
+    "barcode": "8801007683522",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007683522.JPG"
+      }
+    }
+  },
+  {
+    "id": "큐원상쾌환plus",
+    "name": "큐원)상쾌환PLUS3g",
+    "category": "기타",
+    "price": 3900,
+    "saving": 3900,
+    "barcode": "8801013777796",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801013777796.JPG"
+      }
+    }
+  },
+  {
+    "id": "동서포스트콘푸라이트컵시리얼",
+    "name": "동서)포스트콘푸라이트컵시리얼",
+    "category": "기타",
+    "price": 2200,
+    "saving": 2200,
+    "barcode": "8801037096552",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037096552.JPG"
+      }
+    }
+  },
+  {
+    "id": "동서포스트오곡코코볼컵시리얼",
+    "name": "동서)포스트오곡코코볼컵시리얼",
+    "category": "기타",
+    "price": 2200,
+    "saving": 2200,
+    "barcode": "8801037096569",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037096569.JPG"
+      }
+    }
+  },
+  {
+    "id": "동서포스트오레오오즈컵시리얼",
+    "name": "동서)포스트오레오오즈컵시리얼",
+    "category": "기타",
+    "price": 2200,
+    "saving": 2200,
+    "barcode": "8801037096576",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037096576.JPG"
+      }
+    }
+  },
+  {
+    "id": "동서포스트그래놀라저당컵시리얼",
+    "name": "동서)포스트그래놀라저당컵시리얼",
+    "category": "스낵·과자",
+    "price": 2400,
+    "saving": 2400,
+    "barcode": "8801037099768",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037099768.JPG"
+      }
+    }
+  },
+  {
+    "id": "동서오레오오즈마시멜로파티컵시리얼",
+    "name": "동서)오레오오즈마시멜로파티컵시리얼",
+    "category": "아이스크림",
+    "price": 2200,
+    "saving": 2200,
+    "barcode": "8801037100440",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037100440.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵밥치즈불닭마요덮밥",
+    "name": "오뚜기)컵밥치즈불닭마요덮밥",
+    "category": "간편식",
+    "price": 6300,
+    "saving": 6300,
+    "barcode": "8801045246680",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045246680.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵떡볶이오리지널",
+    "name": "오뚜기)컵떡볶이오리지널",
+    "category": "간편식",
+    "price": 3900,
+    "saving": 3900,
+    "barcode": "8801045676869",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045676869.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵밥숙성돼지고기김치찌개밥",
+    "name": "오뚜기)컵밥숙성돼지고기김치찌개밥",
+    "category": "간편식",
+    "price": 5400,
+    "saving": 5400,
+    "barcode": "8801045709192",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045709192.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵밥김치알밥",
+    "name": "오뚜기)컵밥김치알밥",
+    "category": "간편식",
+    "price": 5400,
+    "saving": 5400,
+    "barcode": "8801045892344",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045892344.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵밥버터간장고기덮밥",
+    "name": "오뚜기)컵밥버터간장고기덮밥",
+    "category": "간편식",
+    "price": 6300,
+    "saving": 6300,
+    "barcode": "8801045895352",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045895352.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵떡볶이로제",
+    "name": "오뚜기)컵떡볶이로제",
+    "category": "간편식",
+    "price": 3900,
+    "saving": 3900,
+    "barcode": "8801045906560",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045906560.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원양반밥",
+    "name": "동원)양반밥130g",
+    "category": "기타",
+    "price": 2000,
+    "saving": 2000,
+    "barcode": "8801047170945",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047170945.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원매콤달콤떡볶이",
+    "name": "동원)매콤달콤떡볶이160g",
+    "category": "간편식",
+    "price": 3900,
+    "saving": 3900,
+    "barcode": "8801047416906",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047416906.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원고소한치즈컵떡볶이",
+    "name": "동원)고소한치즈컵떡볶이160g",
+    "category": "간편식",
+    "price": 3900,
+    "saving": 3900,
+    "barcode": "8801047416913",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047416913.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원더매운컵떡볶이",
+    "name": "동원)더매운컵떡볶이160g",
+    "category": "간편식",
+    "price": 3900,
+    "saving": 3900,
+    "barcode": "8801047416920",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047416920.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원양반볶음김치",
+    "name": "동원)양반볶음김치160g",
+    "category": "기타",
+    "price": 3400,
+    "saving": 3400,
+    "barcode": "8801047583554",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047583554.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원양반썰은김치",
+    "name": "동원)양반썰은김치160g",
+    "category": "기타",
+    "price": 3400,
+    "saving": 3400,
+    "barcode": "8801047583585",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047583585.JPG"
+      }
+    }
+  },
+  {
+    "id": "청정원오트밀감자크림10",
+    "name": "청정원)오트밀감자크림50g(10)",
+    "category": "유제품",
+    "price": 3800,
+    "saving": 3800,
+    "barcode": "8801052139333",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052139333.JPG"
+      }
+    }
+  },
+  {
+    "id": "청정원오트밀소고기미역10",
+    "name": "청정원)오트밀소고기미역50g(10)",
+    "category": "유제품",
+    "price": 3800,
+    "saving": 3800,
+    "barcode": "8801052139357",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052139357.JPG"
+      }
+    }
+  },
+  {
+    "id": "롯데오랑지나캔",
+    "name": "롯데)오랑지나캔355ml",
+    "category": "기타",
+    "price": 1800,
+    "saving": 1800,
+    "barcode": "8801056229399",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801056229399.JPG"
+      }
+    }
+  },
+  {
+    "id": "롯데펩시콜라프리바이오틱캔",
+    "name": "롯데)펩시콜라프리바이오틱캔355ml",
+    "category": "음료",
+    "price": 2500,
+    "saving": 2500,
+    "barcode": "8801056913533",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801056913533.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양맵탱청양고추대파라면큰컵",
+    "name": "삼양)맵탱청양고추대파라면큰컵",
+    "category": "라면",
+    "price": 1800,
+    "saving": 1800,
+    "barcode": "8801073216204",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073216204.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj미니파로통곡물밥",
+    "name": "CJ)미니파로통곡물밥110g",
+    "category": "기타",
+    "price": 2600,
+    "saving": 2600,
+    "barcode": "8801392186608",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392186608.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj미니렌틸콩현미밥",
+    "name": "CJ)미니렌틸콩현미밥110g",
+    "category": "기타",
+    "price": 2600,
+    "saving": 2600,
+    "barcode": "8801392186622",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392186622.JPG"
+      }
+    }
+  },
+  {
+    "id": "팔도모던누들흑후추라볶이큰컵",
+    "name": "팔도)모던누들흑후추라볶이큰컵",
+    "category": "기타",
+    "price": 2200,
+    "saving": 2200,
+    "barcode": "8809695257568",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809695257568.JPG"
+      }
+    }
+  },
+  {
+    "id": "팔도모던누들봉골레큰컵",
+    "name": "팔도)모던누들봉골레큰컵",
+    "category": "기타",
+    "price": 2200,
+    "saving": 2200,
+    "barcode": "8809695257629",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809695257629.JPG"
+      }
+    }
+  },
+  {
+    "id": "팔도모던누들트러플불고기큰컵",
+    "name": "팔도)모던누들트러플불고기큰컵",
+    "category": "간편식",
+    "price": 2200,
+    "saving": 2200,
+    "barcode": "8809695257667",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809695257667.JPG"
+      }
+    }
+  },
+  {
+    "id": "하림큼직한건더기두부김치찌개",
+    "name": "하림)큼직한건더기두부김치찌개350g",
+    "category": "기타",
+    "price": 8500,
+    "saving": 8500,
+    "barcode": "8809778499236",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809778499236.JPG"
+      }
+    }
+  },
+  {
+    "id": "하림큼직한건더기두부된장찌개",
+    "name": "하림)큼직한건더기두부된장찌개350g",
+    "category": "기타",
+    "price": 8500,
+    "saving": 8500,
+    "barcode": "8809778499243",
+    "events": {
+      "EMART24": {
+        "type": "1+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809778499243.JPG"
+      }
+    }
+  },
+  {
     "id": "하이네켄넌알콜",
     "name": "하이네켄)넌알콜330ml",
     "category": "주류",
@@ -75541,7 +76069,7 @@
     "events": {
       "EMART24": {
         "type": "1+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/1500000165703.JPG"
       }
@@ -75621,7 +76149,7 @@
     "events": {
       "EMART24": {
         "type": "1+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801069420417.JPG"
       }
@@ -75637,7 +76165,7 @@
     "events": {
       "EMART24": {
         "type": "1+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801069421377.JPG"
       }
@@ -76284,22 +76812,6 @@
     }
   },
   {
-    "id": "cj스팸싱글클래식",
-    "name": "CJ)스팸싱글클래식80g",
-    "category": "기타",
-    "price": 3900,
-    "saving": 3900,
-    "barcode": "8801007117515",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007117515.JPG"
-      }
-    }
-  },
-  {
     "id": "hk헛개수펫",
     "name": "HK)헛개수펫500ml",
     "category": "기타",
@@ -76324,7 +76836,7 @@
     "barcode": "8801007561677",
     "events": {
       "EMART24": {
-        "type": "1+1",
+        "type": "2+1",
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007561677.JPG"
@@ -76344,38 +76856,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007618807.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj비비고참기름김12봉",
-    "name": "CJ)비비고참기름김12봉",
-    "category": "기타",
-    "price": 10800,
-    "saving": 10800,
-    "barcode": "8801007625058",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007625058.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj비비고들기름김12봉",
-    "name": "CJ)비비고들기름김12봉",
-    "category": "기타",
-    "price": 10800,
-    "saving": 10800,
-    "barcode": "8801007683522",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007683522.JPG"
       }
     }
   },
@@ -76620,86 +77100,6 @@
     }
   },
   {
-    "id": "동서포스트콘푸라이트컵시리얼",
-    "name": "동서)포스트콘푸라이트컵시리얼",
-    "category": "기타",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8801037096552",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037096552.JPG"
-      }
-    }
-  },
-  {
-    "id": "동서포스트오곡코코볼컵시리얼",
-    "name": "동서)포스트오곡코코볼컵시리얼",
-    "category": "기타",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8801037096569",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037096569.JPG"
-      }
-    }
-  },
-  {
-    "id": "동서포스트오레오오즈컵시리얼",
-    "name": "동서)포스트오레오오즈컵시리얼",
-    "category": "기타",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8801037096576",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037096576.JPG"
-      }
-    }
-  },
-  {
-    "id": "동서포스트그래놀라저당컵시리얼",
-    "name": "동서)포스트그래놀라저당컵시리얼",
-    "category": "스낵·과자",
-    "price": 2400,
-    "saving": 2400,
-    "barcode": "8801037099768",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037099768.JPG"
-      }
-    }
-  },
-  {
-    "id": "동서오레오오즈마시멜로파티컵시리얼",
-    "name": "동서)오레오오즈마시멜로파티컵시리얼",
-    "category": "아이스크림",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8801037100440",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801037100440.JPG"
-      }
-    }
-  },
-  {
     "id": "도루코pace6면도기1입",
     "name": "도루코)PACE6면도기(1입)",
     "category": "생활용품",
@@ -76732,54 +77132,6 @@
     }
   },
   {
-    "id": "오뚜기컵밥치즈불닭마요덮밥",
-    "name": "오뚜기)컵밥치즈불닭마요덮밥",
-    "category": "간편식",
-    "price": 6300,
-    "saving": 6300,
-    "barcode": "8801045246680",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045246680.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵떡볶이오리지널",
-    "name": "오뚜기)컵떡볶이오리지널",
-    "category": "간편식",
-    "price": 3900,
-    "saving": 3900,
-    "barcode": "8801045676869",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045676869.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵밥숙성돼지고기김치찌개밥",
-    "name": "오뚜기)컵밥숙성돼지고기김치찌개밥",
-    "category": "간편식",
-    "price": 5400,
-    "saving": 5400,
-    "barcode": "8801045709192",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045709192.JPG"
-      }
-    }
-  },
-  {
     "id": "오뚜기바삭한모짜소떡핫도그",
     "name": "오뚜기)바삭한모짜소떡핫도그100g",
     "category": "간편식",
@@ -76792,54 +77144,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045750750.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵밥김치알밥",
-    "name": "오뚜기)컵밥김치알밥",
-    "category": "간편식",
-    "price": 5400,
-    "saving": 5400,
-    "barcode": "8801045892344",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045892344.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵밥버터간장고기덮밥",
-    "name": "오뚜기)컵밥버터간장고기덮밥",
-    "category": "간편식",
-    "price": 6300,
-    "saving": 6300,
-    "barcode": "8801045895352",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045895352.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵떡볶이로제",
-    "name": "오뚜기)컵떡볶이로제",
-    "category": "간편식",
-    "price": 3900,
-    "saving": 3900,
-    "barcode": "8801045906560",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045906560.JPG"
       }
     }
   },
@@ -76888,22 +77192,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801046391693.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원양반밥",
-    "name": "동원)양반밥130g",
-    "category": "기타",
-    "price": 2000,
-    "saving": 2000,
-    "barcode": "8801047170945",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047170945.JPG"
       }
     }
   },
@@ -77100,54 +77388,6 @@
     }
   },
   {
-    "id": "동원매콤달콤떡볶이",
-    "name": "동원)매콤달콤떡볶이160g",
-    "category": "간편식",
-    "price": 3900,
-    "saving": 3900,
-    "barcode": "8801047416906",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047416906.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원고소한치즈컵떡볶이",
-    "name": "동원)고소한치즈컵떡볶이160g",
-    "category": "간편식",
-    "price": 3900,
-    "saving": 3900,
-    "barcode": "8801047416913",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047416913.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원더매운컵떡볶이",
-    "name": "동원)더매운컵떡볶이160g",
-    "category": "간편식",
-    "price": 3900,
-    "saving": 3900,
-    "barcode": "8801047416920",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047416920.JPG"
-      }
-    }
-  },
-  {
     "id": "동원보성홍차한라봉제로아이스티펫",
     "name": "동원)보성홍차한라봉제로아이스티펫500ml",
     "category": "음료",
@@ -77256,38 +77496,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047569800.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원양반볶음김치",
-    "name": "동원)양반볶음김치160g",
-    "category": "기타",
-    "price": 3400,
-    "saving": 3400,
-    "barcode": "8801047583554",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047583554.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원양반썰은김치",
-    "name": "동원)양반썰은김치160g",
-    "category": "기타",
-    "price": 3400,
-    "saving": 3400,
-    "barcode": "8801047583585",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047583585.JPG"
       }
     }
   },
@@ -77624,38 +77832,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801051275179.JPG"
-      }
-    }
-  },
-  {
-    "id": "청정원오트밀감자크림10",
-    "name": "청정원)오트밀감자크림50g(10)",
-    "category": "유제품",
-    "price": 3800,
-    "saving": 3800,
-    "barcode": "8801052139333",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052139333.JPG"
-      }
-    }
-  },
-  {
-    "id": "청정원오트밀소고기미역10",
-    "name": "청정원)오트밀소고기미역50g(10)",
-    "category": "유제품",
-    "price": 3800,
-    "saving": 3800,
-    "barcode": "8801052139357",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052139357.JPG"
       }
     }
   },
@@ -78136,22 +78312,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801069421476.JPG"
-      }
-    }
-  },
-  {
-    "id": "삼양맵탱청양고추대파라면큰컵",
-    "name": "삼양)맵탱청양고추대파라면큰컵",
-    "category": "라면",
-    "price": 1800,
-    "saving": 1800,
-    "barcode": "8801073216204",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073216204.JPG"
       }
     }
   },
@@ -80344,38 +80504,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392186400.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj미니파로통곡물밥",
-    "name": "CJ)미니파로통곡물밥110g",
-    "category": "기타",
-    "price": 2600,
-    "saving": 2600,
-    "barcode": "8801392186608",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392186608.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj미니렌틸콩현미밥",
-    "name": "CJ)미니렌틸콩현미밥110g",
-    "category": "기타",
-    "price": 2600,
-    "saving": 2600,
-    "barcode": "8801392186622",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392186622.JPG"
       }
     }
   },
@@ -82780,54 +82908,6 @@
     }
   },
   {
-    "id": "팔도모던누들흑후추라볶이큰컵",
-    "name": "팔도)모던누들흑후추라볶이큰컵",
-    "category": "기타",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8809695257568",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809695257568.JPG"
-      }
-    }
-  },
-  {
-    "id": "팔도모던누들봉골레큰컵",
-    "name": "팔도)모던누들봉골레큰컵",
-    "category": "기타",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8809695257629",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809695257629.JPG"
-      }
-    }
-  },
-  {
-    "id": "팔도모던누들트러플불고기큰컵",
-    "name": "팔도)모던누들트러플불고기큰컵",
-    "category": "간편식",
-    "price": 2200,
-    "saving": 2200,
-    "barcode": "8809695257667",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809695257667.JPG"
-      }
-    }
-  },
-  {
     "id": "초월홍삼발효홍삼진ck",
     "name": "초월홍삼)발효홍삼진CK15g",
     "category": "기타",
@@ -83000,38 +83080,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809709263400.JPG"
-      }
-    }
-  },
-  {
-    "id": "하림큼직한건더기두부김치찌개",
-    "name": "하림)큼직한건더기두부김치찌개350g",
-    "category": "기타",
-    "price": 8500,
-    "saving": 8500,
-    "barcode": "8809778499236",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809778499236.JPG"
-      }
-    }
-  },
-  {
-    "id": "하림큼직한건더기두부된장찌개",
-    "name": "하림)큼직한건더기두부된장찌개350g",
-    "category": "기타",
-    "price": 8500,
-    "saving": 8500,
-    "barcode": "8809778499243",
-    "events": {
-      "EMART24": {
-        "type": "1+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809778499243.JPG"
       }
     }
   },
@@ -83420,6 +83468,1110 @@
     }
   },
   {
+    "id": "따블라면얼큰소고기맛",
+    "name": "따블라면 얼큰소고기맛",
+    "category": "라면",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "8800342850002",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800342850002.JPG"
+      }
+    }
+  },
+  {
+    "id": "따블라면짜장",
+    "name": "따블라면 짜장",
+    "category": "라면",
+    "price": 2350,
+    "saving": 783,
+    "barcode": "8800342850019",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800342850019.JPG"
+      }
+    }
+  },
+  {
+    "id": "하림대파육개장면",
+    "name": "하림)대파육개장면",
+    "category": "간편식",
+    "price": 1800,
+    "saving": 600,
+    "barcode": "8800354751816",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800354751816.JPG"
+      }
+    }
+  },
+  {
+    "id": "김찌면",
+    "name": "김찌면",
+    "category": "기타",
+    "price": 2200,
+    "saving": 733,
+    "barcode": "8800354973447",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800354973447.JPG"
+      }
+    }
+  },
+  {
+    "id": "샘표우리엄마깻잎매콤한맛",
+    "name": "샘표)우리엄마깻잎매콤한맛",
+    "category": "기타",
+    "price": 3200,
+    "saving": 1067,
+    "barcode": "8801005305839",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801005305839.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반발아현미밥36",
+    "name": "CJ)햇반발아현미밥210g(36)",
+    "category": "기타",
+    "price": 3200,
+    "saving": 1067,
+    "barcode": "8801007010410",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007010410.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반흑미밥36",
+    "name": "CJ)햇반흑미밥210g(36)",
+    "category": "기타",
+    "price": 3200,
+    "saving": 1067,
+    "barcode": "8801007038780",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007038780.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj큰햇반30",
+    "name": "CJ)큰햇반300g(30)",
+    "category": "기타",
+    "price": 3400,
+    "saving": 1133,
+    "barcode": "8801007054186",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007054186.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반48",
+    "name": "CJ)햇반210g(48)",
+    "category": "기타",
+    "price": 2400,
+    "saving": 800,
+    "barcode": "8801007310572",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007310572.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반순두부찌개국밥",
+    "name": "CJ)햇반순두부찌개국밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007403168",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007403168.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반사골곰탕국밥",
+    "name": "CJ)햇반사골곰탕국밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007403182",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007403182.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반황태국밥",
+    "name": "CJ)햇반황태국밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007403205",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007403205.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반미역국밥",
+    "name": "CJ)햇반미역국밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007403267",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007403267.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반강된장보리비빔밥",
+    "name": "CJ)햇반강된장보리비빔밥",
+    "category": "기타",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007423180",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007423180.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반직화짜장덮밥",
+    "name": "CJ)햇반직화짜장덮밥",
+    "category": "라면",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007446998",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007446998.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반중화마파덮밥",
+    "name": "CJ)햇반중화마파덮밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007566412",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007566412.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반철판제육덮밥",
+    "name": "CJ)햇반철판제육덮밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007611679",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007611679.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반철판김치덮밥",
+    "name": "CJ)햇반철판김치덮밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007638225",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007638225.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반매일잡곡밥36",
+    "name": "CJ)햇반매일잡곡밥210g(36)",
+    "category": "기타",
+    "price": 3200,
+    "saving": 1067,
+    "barcode": "8801007684543",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007684543.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반스팸마요덮밥",
+    "name": "CJ)햇반스팸마요덮밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007732442",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007732442.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반버터장조림비빔밥",
+    "name": "CJ)햇반버터장조림비빔밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007732466",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007732466.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반치킨마요덮밥",
+    "name": "CJ)햇반치킨마요덮밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007778280",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007778280.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반매일찰잡곡밥36",
+    "name": "CJ)햇반매일찰잡곡밥210g(36)",
+    "category": "기타",
+    "price": 3200,
+    "saving": 1067,
+    "barcode": "8801007818955",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007818955.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반김치날치알밥컵밥",
+    "name": "CJ)햇반김치날치알밥컵밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007820392",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007820392.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반참치마요덮밥",
+    "name": "CJ)햇반참치마요덮밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007833620",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007833620.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj햇반스팸김치덮밥",
+    "name": "CJ)햇반스팸김치덮밥",
+    "category": "간편식",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801007867045",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007867045.JPG"
+      }
+    }
+  },
+  {
+    "id": "농심사리곰탕큰사발",
+    "name": "농심)사리곰탕큰사발",
+    "category": "간편식",
+    "price": 1600,
+    "saving": 533,
+    "barcode": "8801043015943",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043015943.JPG"
+      }
+    }
+  },
+  {
+    "id": "농심신라면골드봉지4입",
+    "name": "농심)신라면골드봉지*4입",
+    "category": "라면",
+    "price": 6000,
+    "saving": 2000,
+    "barcode": "8801043056977",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043056977.JPG"
+      }
+    }
+  },
+  {
+    "id": "농심신라면더레드봉지4입",
+    "name": "농심)신라면더레드봉지*4입",
+    "category": "라면",
+    "price": 6000,
+    "saving": 2000,
+    "barcode": "8801043069663",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043069663.JPG"
+      }
+    }
+  },
+  {
+    "id": "농심매콤마요볶음너구리큰사발면",
+    "name": "농심)매콤마요볶음너구리큰사발면",
+    "category": "기타",
+    "price": 1900,
+    "saving": 633,
+    "barcode": "8801043073080",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043073080.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기짜슐랭봉지면",
+    "name": "오뚜기)짜슐랭봉지면",
+    "category": "기타",
+    "price": 1200,
+    "saving": 400,
+    "barcode": "8801045033181",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045033181.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기콕콕콕참깨란볶이용기",
+    "name": "오뚜기)콕콕콕참깨란볶이용기",
+    "category": "기타",
+    "price": 2300,
+    "saving": 767,
+    "barcode": "8801045236117",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045236117.JPG"
+      }
+    }
+  },
+  {
+    "id": "더본빽짜장용기",
+    "name": "더본)빽짜장용기115g",
+    "category": "라면",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "8801045245980",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045245980.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵밥전주식콩나물국밥",
+    "name": "오뚜기)컵밥전주식콩나물국밥",
+    "category": "간편식",
+    "price": 5400,
+    "saving": 1800,
+    "barcode": "8801045349473",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045349473.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기한강라면봉지4입",
+    "name": "오뚜기)한강라면봉지(4입)",
+    "category": "라면",
+    "price": 7200,
+    "saving": 2400,
+    "barcode": "8801045452340",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045452340.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기참깨라면봉지면4입",
+    "name": "오뚜기)참깨라면봉지면*4입",
+    "category": "라면",
+    "price": 6000,
+    "saving": 2000,
+    "barcode": "8801045526201",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045526201.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵누들우동맛소컵",
+    "name": "오뚜기)컵누들우동맛소컵",
+    "category": "라면",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "8801045571867",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045571867.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵누들베트남쌀국수맛소컵",
+    "name": "오뚜기)컵누들베트남쌀국수맛소컵",
+    "category": "라면",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "8801045574097",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045574097.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기짜슐랭봉지면5입",
+    "name": "오뚜기)짜슐랭봉지면*5입",
+    "category": "기타",
+    "price": 6000,
+    "saving": 2000,
+    "barcode": "8801045662305",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045662305.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기제주똣똣라면",
+    "name": "오뚜기)제주똣똣라면100g",
+    "category": "라면",
+    "price": 2500,
+    "saving": 833,
+    "barcode": "8801045833934",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045833934.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵밥참기름김치볶음밥",
+    "name": "오뚜기)컵밥참기름김치볶음밥259g",
+    "category": "간편식",
+    "price": 5400,
+    "saving": 1800,
+    "barcode": "8801045875538",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045875538.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기맛있는작은밥",
+    "name": "오뚜기)맛있는작은밥150g",
+    "category": "기타",
+    "price": 2100,
+    "saving": 700,
+    "barcode": "8801045890692",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045890692.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기옛날누룽지",
+    "name": "오뚜기)옛날누룽지60g",
+    "category": "기타",
+    "price": 3000,
+    "saving": 1000,
+    "barcode": "8801045890715",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045890715.JPG"
+      }
+    }
+  },
+  {
+    "id": "오뚜기컵밥얼큰순후추돼지국밥",
+    "name": "오뚜기)컵밥얼큰순후추돼지국밥",
+    "category": "간편식",
+    "price": 5400,
+    "saving": 1800,
+    "barcode": "8801045897585",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045897585.JPG"
+      }
+    }
+  },
+  {
+    "id": "더본빽라면용기",
+    "name": "더본)빽라면용기110g",
+    "category": "라면",
+    "price": 1800,
+    "saving": 600,
+    "barcode": "8801045922959",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045922959.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원양반참치죽287",
+    "name": "동원)양반참치죽287.5g",
+    "category": "간편식",
+    "price": 5200,
+    "saving": 1733,
+    "barcode": "8801047161585",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047161585.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원양반쇠고기죽287",
+    "name": "동원)양반쇠고기죽287.5g",
+    "category": "간편식",
+    "price": 5200,
+    "saving": 1733,
+    "barcode": "8801047161608",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047161608.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원양반참기름식탁김",
+    "name": "동원)양반참기름식탁김17g",
+    "category": "기타",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "8801047222118",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047222118.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원양반더바삭한김",
+    "name": "동원)양반더바삭한김5g",
+    "category": "기타",
+    "price": 1000,
+    "saving": 333,
+    "barcode": "8801047224259",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047224259.JPG"
+      }
+    }
+  },
+  {
+    "id": "동원쌀떡국큰컵",
+    "name": "동원)쌀떡국큰컵",
+    "category": "라면",
+    "price": 3900,
+    "saving": 1300,
+    "barcode": "8801047416395",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047416395.JPG"
+      }
+    }
+  },
+  {
+    "id": "청정원멸치컵쌀국수소컵",
+    "name": "청정원)멸치컵쌀국수소컵58g",
+    "category": "라면",
+    "price": 2000,
+    "saving": 667,
+    "barcode": "8801052115283",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052115283.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양삼양1963봉지",
+    "name": "삼양)삼양1963봉지",
+    "category": "기타",
+    "price": 1900,
+    "saving": 633,
+    "barcode": "8801073117037",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073117037.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양짜르르봉지",
+    "name": "삼양)짜르르봉지",
+    "category": "기타",
+    "price": 1600,
+    "saving": 533,
+    "barcode": "8801073117471",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073117471.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양삼양1963봉지4입",
+    "name": "삼양)삼양1963봉지*4입",
+    "category": "기타",
+    "price": 7600,
+    "saving": 2533,
+    "barcode": "8801073145085",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073145085.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양짜르르봉지4입",
+    "name": "삼양)짜르르봉지(4입)",
+    "category": "기타",
+    "price": 6400,
+    "saving": 2133,
+    "barcode": "8801073145382",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073145382.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양로제불닭납작당면",
+    "name": "삼양)로제불닭납작당면",
+    "category": "라면",
+    "price": 3500,
+    "saving": 1167,
+    "barcode": "8801073311305",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073311305.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양칙키피프로틴팝콩메이플맛10",
+    "name": "삼양)칙키피프로틴팝콩메이플맛70g(10)",
+    "category": "기타",
+    "price": 2500,
+    "saving": 833,
+    "barcode": "8801073313132",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073313132.JPG"
+      }
+    }
+  },
+  {
+    "id": "삼양칙키피프로틴팝콩치즈맛10",
+    "name": "삼양)칙키피프로틴팝콩치즈맛70g(10)",
+    "category": "유제품",
+    "price": 2500,
+    "saving": 833,
+    "barcode": "8801073313149",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": true,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073313149.JPG"
+      }
+    }
+  },
+  {
+    "id": "농심켈로그첵스초코",
+    "name": "농심)켈로그첵스초코230g",
+    "category": "기타",
+    "price": 4800,
+    "saving": 1600,
+    "barcode": "8801083272306",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083272306.JPG"
+      }
+    }
+  },
+  {
+    "id": "농심켈로그콘푸로스트",
+    "name": "농심)켈로그콘푸로스트230g",
+    "category": "기타",
+    "price": 4000,
+    "saving": 1333,
+    "barcode": "8801083362304",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083362304.JPG"
+      }
+    }
+  },
+  {
+    "id": "농심켈로그저당그래놀라",
+    "name": "농심)켈로그저당그래놀라300g",
+    "category": "스낵·과자",
+    "price": 7600,
+    "saving": 2533,
+    "barcode": "8801083422916",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083422916.JPG"
+      }
+    }
+  },
+  {
+    "id": "롯데생크림로제스파게티",
+    "name": "롯데)생크림로제스파게티220g",
+    "category": "간편식",
+    "price": 4700,
+    "saving": 1567,
+    "barcode": "8801118005824",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801118005824.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj오쌀미x햇반파로누룽지",
+    "name": "CJ)오쌀미X햇반파로누룽지30g",
+    "category": "기타",
+    "price": 2400,
+    "saving": 800,
+    "barcode": "8801392154942",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392154942.JPG"
+      }
+    }
+  },
+  {
+    "id": "cj오쌀미x햇반현미누룽지",
+    "name": "CJ)오쌀미X햇반현미누룽지30g",
+    "category": "기타",
+    "price": 2400,
+    "saving": 800,
+    "barcode": "8801392154966",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392154966.JPG"
+      }
+    }
+  },
+  {
+    "id": "영풍요뽀끼치즈떡볶이컵",
+    "name": "영풍)요뽀끼치즈떡볶이컵120g",
+    "category": "간편식",
+    "price": 2700,
+    "saving": 900,
+    "barcode": "8809054400192",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809054400192.JPG"
+      }
+    }
+  },
+  {
+    "id": "영풍요뽀끼짜장떡볶이컵",
+    "name": "영풍)요뽀끼짜장떡볶이컵120g",
+    "category": "라면",
+    "price": 2700,
+    "saving": 900,
+    "barcode": "8809054400529",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809054400529.JPG"
+      }
+    }
+  },
+  {
+    "id": "영풍요뽀끼매콤달콤떡볶이컵",
+    "name": "영풍)요뽀끼매콤달콤떡볶이컵140g",
+    "category": "간편식",
+    "price": 2700,
+    "saving": 900,
+    "barcode": "8809054409034",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809054409034.JPG"
+      }
+    }
+  },
+  {
+    "id": "태경아기상어고소한짜장떡볶이컵",
+    "name": "태경)아기상어고소한짜장떡볶이컵",
+    "category": "라면",
+    "price": 3600,
+    "saving": 1200,
+    "barcode": "8809061671493",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809061671493.JPG"
+      }
+    }
+  },
+  {
+    "id": "태경아기상어크림떡볶이컵",
+    "name": "태경)아기상어크림떡볶이컵",
+    "category": "간편식",
+    "price": 3600,
+    "saving": 1200,
+    "barcode": "8809832940254",
+    "events": {
+      "EMART24": {
+        "type": "2+1",
+        "isNew": false,
+        "daysLeft": null,
+        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809832940254.JPG"
+      }
+    }
+  },
+  {
     "id": "오비카스제로캔",
     "name": "오비)카스제로캔500ml",
     "category": "주류",
@@ -83717,7 +84869,7 @@
     "events": {
       "EMART24": {
         "type": "2+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809117022576.JPG"
       }
@@ -83733,7 +84885,7 @@
     "events": {
       "EMART24": {
         "type": "2+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809117022583.JPG"
       }
@@ -83749,7 +84901,7 @@
     "events": {
       "EMART24": {
         "type": "2+1",
-        "isNew": true,
+        "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809117022606.JPG"
       }
@@ -84056,22 +85208,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/6974906992001.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심매콤마요볶음너구리큰사발면",
-    "name": "농심)매콤마요볶음너구리큰사발면",
-    "category": "기타",
-    "price": 1900,
-    "saving": 633,
-    "barcode": "8801043073080",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043073080.JPG"
       }
     }
   },
@@ -86108,70 +87244,6 @@
     }
   },
   {
-    "id": "따블라면얼큰소고기맛",
-    "name": "따블라면 얼큰소고기맛",
-    "category": "라면",
-    "price": 2000,
-    "saving": 667,
-    "barcode": "8800342850002",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800342850002.JPG"
-      }
-    }
-  },
-  {
-    "id": "따블라면짜장",
-    "name": "따블라면 짜장",
-    "category": "라면",
-    "price": 2350,
-    "saving": 783,
-    "barcode": "8800342850019",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800342850019.JPG"
-      }
-    }
-  },
-  {
-    "id": "하림대파육개장면",
-    "name": "하림)대파육개장면",
-    "category": "간편식",
-    "price": 1800,
-    "saving": 600,
-    "barcode": "8800354751816",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800354751816.JPG"
-      }
-    }
-  },
-  {
-    "id": "김찌면",
-    "name": "김찌면",
-    "category": "기타",
-    "price": 2200,
-    "saving": 733,
-    "barcode": "8800354973447",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800354973447.JPG"
-      }
-    }
-  },
-  {
     "id": "질러직화육포",
     "name": "질러)직화육포45g",
     "category": "기타",
@@ -86204,54 +87276,6 @@
     }
   },
   {
-    "id": "샘표우리엄마깻잎매콤한맛",
-    "name": "샘표)우리엄마깻잎매콤한맛",
-    "category": "기타",
-    "price": 3200,
-    "saving": 1067,
-    "barcode": "8801005305839",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801005305839.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반발아현미밥36",
-    "name": "CJ)햇반발아현미밥210g(36)",
-    "category": "기타",
-    "price": 3200,
-    "saving": 1067,
-    "barcode": "8801007010410",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007010410.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반흑미밥36",
-    "name": "CJ)햇반흑미밥210g(36)",
-    "category": "기타",
-    "price": 3200,
-    "saving": 1067,
-    "barcode": "8801007038780",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007038780.JPG"
-      }
-    }
-  },
-  {
     "id": "cj사계절쌈장",
     "name": "CJ)사계절쌈장170g",
     "category": "기타",
@@ -86264,38 +87288,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007052816.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj큰햇반30",
-    "name": "CJ)큰햇반300g(30)",
-    "category": "기타",
-    "price": 3400,
-    "saving": 1133,
-    "barcode": "8801007054186",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007054186.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반48",
-    "name": "CJ)햇반210g(48)",
-    "category": "기타",
-    "price": 2400,
-    "saving": 800,
-    "barcode": "8801007310572",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007310572.JPG"
       }
     }
   },
@@ -86316,86 +87308,6 @@
     }
   },
   {
-    "id": "cj햇반순두부찌개국밥",
-    "name": "CJ)햇반순두부찌개국밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007403168",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007403168.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반사골곰탕국밥",
-    "name": "CJ)햇반사골곰탕국밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007403182",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007403182.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반황태국밥",
-    "name": "CJ)햇반황태국밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007403205",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007403205.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반미역국밥",
-    "name": "CJ)햇반미역국밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007403267",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007403267.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반강된장보리비빔밥",
-    "name": "CJ)햇반강된장보리비빔밥",
-    "category": "기타",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007423180",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007423180.JPG"
-      }
-    }
-  },
-  {
     "id": "cj비비고찐만두",
     "name": "CJ)비비고찐만두168g",
     "category": "간편식",
@@ -86408,22 +87320,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007429298.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반직화짜장덮밥",
-    "name": "CJ)햇반직화짜장덮밥",
-    "category": "라면",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007446998",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007446998.JPG"
       }
     }
   },
@@ -86444,38 +87340,6 @@
     }
   },
   {
-    "id": "cj햇반중화마파덮밥",
-    "name": "CJ)햇반중화마파덮밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007566412",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007566412.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반철판제육덮밥",
-    "name": "CJ)햇반철판제육덮밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007611679",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007611679.JPG"
-      }
-    }
-  },
-  {
     "id": "cj비비고김치볶음",
     "name": "CJ)비비고김치볶음150g",
     "category": "기타",
@@ -86488,134 +87352,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007636009.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반철판김치덮밥",
-    "name": "CJ)햇반철판김치덮밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007638225",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007638225.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반매일잡곡밥36",
-    "name": "CJ)햇반매일잡곡밥210g(36)",
-    "category": "기타",
-    "price": 3200,
-    "saving": 1067,
-    "barcode": "8801007684543",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007684543.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반스팸마요덮밥",
-    "name": "CJ)햇반스팸마요덮밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007732442",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007732442.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반버터장조림비빔밥",
-    "name": "CJ)햇반버터장조림비빔밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007732466",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007732466.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반치킨마요덮밥",
-    "name": "CJ)햇반치킨마요덮밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007778280",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007778280.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반매일찰잡곡밥36",
-    "name": "CJ)햇반매일찰잡곡밥210g(36)",
-    "category": "기타",
-    "price": 3200,
-    "saving": 1067,
-    "barcode": "8801007818955",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007818955.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반김치날치알밥컵밥",
-    "name": "CJ)햇반김치날치알밥컵밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007820392",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007820392.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반참치마요덮밥",
-    "name": "CJ)햇반참치마요덮밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007833620",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007833620.JPG"
       }
     }
   },
@@ -86664,22 +87400,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007841113.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj햇반스팸김치덮밥",
-    "name": "CJ)햇반스팸김치덮밥",
-    "category": "간편식",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801007867045",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801007867045.JPG"
       }
     }
   },
@@ -87452,22 +88172,6 @@
     }
   },
   {
-    "id": "농심사리곰탕큰사발",
-    "name": "농심)사리곰탕큰사발",
-    "category": "간편식",
-    "price": 1600,
-    "saving": 533,
-    "barcode": "8801043015943",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043015943.JPG"
-      }
-    }
-  },
-  {
     "id": "농심고구마깡16",
     "name": "농심)고구마깡83g(16)",
     "category": "기타",
@@ -87496,38 +88200,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043036139.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심신라면골드봉지4입",
-    "name": "농심)신라면골드봉지*4입",
-    "category": "라면",
-    "price": 6000,
-    "saving": 2000,
-    "barcode": "8801043056977",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043056977.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심신라면더레드봉지4입",
-    "name": "농심)신라면더레드봉지*4입",
-    "category": "라면",
-    "price": 6000,
-    "saving": 2000,
-    "barcode": "8801043069663",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801043069663.JPG"
       }
     }
   },
@@ -87564,22 +88236,6 @@
     }
   },
   {
-    "id": "오뚜기짜슐랭봉지면",
-    "name": "오뚜기)짜슐랭봉지면",
-    "category": "기타",
-    "price": 1200,
-    "saving": 400,
-    "barcode": "8801045033181",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045033181.JPG"
-      }
-    }
-  },
-  {
     "id": "오뚜기진라면볶음밥컵",
     "name": "오뚜기)진라면볶음밥컵230g",
     "category": "라면",
@@ -87596,54 +88252,6 @@
     }
   },
   {
-    "id": "오뚜기콕콕콕참깨란볶이용기",
-    "name": "오뚜기)콕콕콕참깨란볶이용기",
-    "category": "기타",
-    "price": 2300,
-    "saving": 767,
-    "barcode": "8801045236117",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045236117.JPG"
-      }
-    }
-  },
-  {
-    "id": "더본빽짜장용기",
-    "name": "더본)빽짜장용기115g",
-    "category": "라면",
-    "price": 2000,
-    "saving": 667,
-    "barcode": "8801045245980",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045245980.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵밥전주식콩나물국밥",
-    "name": "오뚜기)컵밥전주식콩나물국밥",
-    "category": "간편식",
-    "price": 5400,
-    "saving": 1800,
-    "barcode": "8801045349473",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045349473.JPG"
-      }
-    }
-  },
-  {
     "id": "오뚜기uno페퍼로니피자",
     "name": "오뚜기)UNO페퍼로니피자180g",
     "category": "기타",
@@ -87656,86 +88264,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045435169.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기한강라면봉지4입",
-    "name": "오뚜기)한강라면봉지(4입)",
-    "category": "라면",
-    "price": 7200,
-    "saving": 2400,
-    "barcode": "8801045452340",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045452340.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기참깨라면봉지면4입",
-    "name": "오뚜기)참깨라면봉지면*4입",
-    "category": "라면",
-    "price": 6000,
-    "saving": 2000,
-    "barcode": "8801045526201",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045526201.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵누들우동맛소컵",
-    "name": "오뚜기)컵누들우동맛소컵",
-    "category": "라면",
-    "price": 2000,
-    "saving": 667,
-    "barcode": "8801045571867",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045571867.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵누들베트남쌀국수맛소컵",
-    "name": "오뚜기)컵누들베트남쌀국수맛소컵",
-    "category": "라면",
-    "price": 2000,
-    "saving": 667,
-    "barcode": "8801045574097",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045574097.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기짜슐랭봉지면5입",
-    "name": "오뚜기)짜슐랭봉지면*5입",
-    "category": "기타",
-    "price": 6000,
-    "saving": 2000,
-    "barcode": "8801045662305",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045662305.JPG"
       }
     }
   },
@@ -87804,22 +88332,6 @@
     }
   },
   {
-    "id": "오뚜기제주똣똣라면",
-    "name": "오뚜기)제주똣똣라면100g",
-    "category": "라면",
-    "price": 2500,
-    "saving": 833,
-    "barcode": "8801045833934",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045833934.JPG"
-      }
-    }
-  },
-  {
     "id": "오뚜기라망스트링치즈플레인",
     "name": "오뚜기)라망스트링치즈플레인20g",
     "category": "유제품",
@@ -87852,86 +88364,6 @@
     }
   },
   {
-    "id": "오뚜기컵밥참기름김치볶음밥",
-    "name": "오뚜기)컵밥참기름김치볶음밥259g",
-    "category": "간편식",
-    "price": 5400,
-    "saving": 1800,
-    "barcode": "8801045875538",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045875538.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기맛있는작은밥",
-    "name": "오뚜기)맛있는작은밥150g",
-    "category": "기타",
-    "price": 2100,
-    "saving": 700,
-    "barcode": "8801045890692",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045890692.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기옛날누룽지",
-    "name": "오뚜기)옛날누룽지60g",
-    "category": "기타",
-    "price": 3000,
-    "saving": 1000,
-    "barcode": "8801045890715",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045890715.JPG"
-      }
-    }
-  },
-  {
-    "id": "오뚜기컵밥얼큰순후추돼지국밥",
-    "name": "오뚜기)컵밥얼큰순후추돼지국밥",
-    "category": "간편식",
-    "price": 5400,
-    "saving": 1800,
-    "barcode": "8801045897585",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045897585.JPG"
-      }
-    }
-  },
-  {
-    "id": "더본빽라면용기",
-    "name": "더본)빽라면용기110g",
-    "category": "라면",
-    "price": 1800,
-    "saving": 600,
-    "barcode": "8801045922959",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801045922959.JPG"
-      }
-    }
-  },
-  {
     "id": "오뚜기새우볶음밥컵",
     "name": "오뚜기)새우볶음밥컵230g",
     "category": "기타",
@@ -87948,38 +88380,6 @@
     }
   },
   {
-    "id": "동원양반참치죽287",
-    "name": "동원)양반참치죽287.5g",
-    "category": "간편식",
-    "price": 5200,
-    "saving": 1733,
-    "barcode": "8801047161585",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047161585.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원양반쇠고기죽287",
-    "name": "동원)양반쇠고기죽287.5g",
-    "category": "간편식",
-    "price": 5200,
-    "saving": 1733,
-    "barcode": "8801047161608",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047161608.JPG"
-      }
-    }
-  },
-  {
     "id": "동원상상육포불닭bbq",
     "name": "동원)상상육포불닭BBQ36g",
     "category": "기타",
@@ -87992,54 +88392,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047183884.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원양반참기름식탁김",
-    "name": "동원)양반참기름식탁김17g",
-    "category": "기타",
-    "price": 2000,
-    "saving": 667,
-    "barcode": "8801047222118",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047222118.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원양반더바삭한김",
-    "name": "동원)양반더바삭한김5g",
-    "category": "기타",
-    "price": 1000,
-    "saving": 333,
-    "barcode": "8801047224259",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047224259.JPG"
-      }
-    }
-  },
-  {
-    "id": "동원쌀떡국큰컵",
-    "name": "동원)쌀떡국큰컵",
-    "category": "라면",
-    "price": 3900,
-    "saving": 1300,
-    "barcode": "8801047416395",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801047416395.JPG"
       }
     }
   },
@@ -88200,22 +88552,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052105048.JPG"
-      }
-    }
-  },
-  {
-    "id": "청정원멸치컵쌀국수소컵",
-    "name": "청정원)멸치컵쌀국수소컵58g",
-    "category": "라면",
-    "price": 2000,
-    "saving": 667,
-    "barcode": "8801052115283",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801052115283.JPG"
       }
     }
   },
@@ -88780,70 +89116,6 @@
     }
   },
   {
-    "id": "삼양삼양1963봉지",
-    "name": "삼양)삼양1963봉지",
-    "category": "기타",
-    "price": 1900,
-    "saving": 633,
-    "barcode": "8801073117037",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073117037.JPG"
-      }
-    }
-  },
-  {
-    "id": "삼양짜르르봉지",
-    "name": "삼양)짜르르봉지",
-    "category": "기타",
-    "price": 1600,
-    "saving": 533,
-    "barcode": "8801073117471",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073117471.JPG"
-      }
-    }
-  },
-  {
-    "id": "삼양삼양1963봉지4입",
-    "name": "삼양)삼양1963봉지*4입",
-    "category": "기타",
-    "price": 7600,
-    "saving": 2533,
-    "barcode": "8801073145085",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073145085.JPG"
-      }
-    }
-  },
-  {
-    "id": "삼양짜르르봉지4입",
-    "name": "삼양)짜르르봉지(4입)",
-    "category": "기타",
-    "price": 6400,
-    "saving": 2133,
-    "barcode": "8801073145382",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073145382.JPG"
-      }
-    }
-  },
-  {
     "id": "삼양탱글갈릭오일파스타큰컵",
     "name": "삼양)탱글갈릭오일파스타큰컵",
     "category": "간편식",
@@ -88888,22 +89160,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073217294.JPG"
-      }
-    }
-  },
-  {
-    "id": "삼양로제불닭납작당면",
-    "name": "삼양)로제불닭납작당면",
-    "category": "라면",
-    "price": 3500,
-    "saving": 1167,
-    "barcode": "8801073311305",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801073311305.JPG"
       }
     }
   },
@@ -88968,54 +89224,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801074010535.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심켈로그첵스초코",
-    "name": "농심)켈로그첵스초코230g",
-    "category": "기타",
-    "price": 4800,
-    "saving": 1600,
-    "barcode": "8801083272306",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083272306.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심켈로그콘푸로스트",
-    "name": "농심)켈로그콘푸로스트230g",
-    "category": "기타",
-    "price": 4000,
-    "saving": 1333,
-    "barcode": "8801083362304",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083362304.JPG"
-      }
-    }
-  },
-  {
-    "id": "농심켈로그저당그래놀라",
-    "name": "농심)켈로그저당그래놀라300g",
-    "category": "스낵·과자",
-    "price": 7600,
-    "saving": 2533,
-    "barcode": "8801083422916",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801083422916.JPG"
       }
     }
   },
@@ -89512,22 +89720,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801117796204.JPG"
-      }
-    }
-  },
-  {
-    "id": "롯데생크림로제스파게티",
-    "name": "롯데)생크림로제스파게티220g",
-    "category": "간편식",
-    "price": 4700,
-    "saving": 1567,
-    "barcode": "8801118005824",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801118005824.JPG"
       }
     }
   },
@@ -90168,38 +90360,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392135927.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj오쌀미x햇반파로누룽지",
-    "name": "CJ)오쌀미X햇반파로누룽지30g",
-    "category": "기타",
-    "price": 2400,
-    "saving": 800,
-    "barcode": "8801392154942",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392154942.JPG"
-      }
-    }
-  },
-  {
-    "id": "cj오쌀미x햇반현미누룽지",
-    "name": "CJ)오쌀미X햇반현미누룽지30g",
-    "category": "기타",
-    "price": 2400,
-    "saving": 800,
-    "barcode": "8801392154966",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801392154966.JPG"
       }
     }
   },
@@ -90968,70 +91128,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8806322114263.JPG"
-      }
-    }
-  },
-  {
-    "id": "영풍요뽀끼치즈떡볶이컵",
-    "name": "영풍)요뽀끼치즈떡볶이컵120g",
-    "category": "간편식",
-    "price": 2700,
-    "saving": 900,
-    "barcode": "8809054400192",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809054400192.JPG"
-      }
-    }
-  },
-  {
-    "id": "영풍요뽀끼짜장떡볶이컵",
-    "name": "영풍)요뽀끼짜장떡볶이컵120g",
-    "category": "라면",
-    "price": 2700,
-    "saving": 900,
-    "barcode": "8809054400529",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809054400529.JPG"
-      }
-    }
-  },
-  {
-    "id": "영풍요뽀끼매콤달콤떡볶이컵",
-    "name": "영풍)요뽀끼매콤달콤떡볶이컵140g",
-    "category": "간편식",
-    "price": 2700,
-    "saving": 900,
-    "barcode": "8809054409034",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809054409034.JPG"
-      }
-    }
-  },
-  {
-    "id": "태경아기상어고소한짜장떡볶이컵",
-    "name": "태경)아기상어고소한짜장떡볶이컵",
-    "category": "라면",
-    "price": 3600,
-    "saving": 1200,
-    "barcode": "8809061671493",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809061671493.JPG"
       }
     }
   },
@@ -92216,22 +92312,6 @@
         "isNew": false,
         "daysLeft": null,
         "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809778497799.JPG"
-      }
-    }
-  },
-  {
-    "id": "태경아기상어크림떡볶이컵",
-    "name": "태경)아기상어크림떡볶이컵",
-    "category": "간편식",
-    "price": 3600,
-    "saving": 1200,
-    "barcode": "8809832940254",
-    "events": {
-      "EMART24": {
-        "type": "2+1",
-        "isNew": false,
-        "daysLeft": null,
-        "image": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809832940254.JPG"
       }
     }
   },
